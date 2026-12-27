@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Blue Light Filter
+Comment=Adjust screen warmth / blue light (Redshift)
+Exec=__PREFIX__/bin/blue-light-filter
+Icon=blue-light-filter
+Terminal=false
+Categories=Settings;

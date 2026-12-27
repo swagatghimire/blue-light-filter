@@ -1,0 +1,10 @@
+Package: blue-light-filter
+Version: 1.0
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: Local User <local@localhost>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, redshift
+Description: GUI menu for adjusting screen blue light (Redshift)
+ Persistent GTK window with default and custom color-temperature presets,
+ a slider, autosave, tray icon and login autostart. No terminal needed.
