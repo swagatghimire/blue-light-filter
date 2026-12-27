@@ -2,6 +2,8 @@
 
 A persistent GTK GUI for Redshift that adjusts screen warmth with default and custom color-temperature presets, a slider, tray minimization, saved settings, and login autostart — no terminal needed.
 
+![Blue Light Filter window](docs/screenshot.png)
+
 ## Install (auto-installs dependencies)
 ```sh
 unzip blue-light-filter-portable.zip
